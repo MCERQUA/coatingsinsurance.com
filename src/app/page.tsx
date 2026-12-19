@@ -10,6 +10,8 @@ import { CTABand } from "@/components/sections/CTABand";
 import { Footer } from "@/components/sections/Footer";
 import { SITE, SERVICES, FAQS } from "@/lib/site";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
